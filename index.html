@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternTrack | Internship Eligibility Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">InternTrack.</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#register">Student Registration</a>
+            <a href="#internships">Internships</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">YOUR CAREER STARTS HERE</p>
+
+            <h1>Find Internships<br>That Match Your Skills.</h1>
+
+            <p class="description">
+                Discover internship opportunities based on your
+                CGPA, academic branch, semester and technical skills.
+            </p>
+
+            <a href="#register" class="main-btn">
+                Check My Eligibility
+            </a>
+        </div>
+
+        <div class="hero-card">
+            <div class="card-icon">🎓</div>
+            <h2>Welcome to InternTrack</h2>
+            <p>Your smart internship eligibility finder.</p>
+
+            <div class="feature">✓ Skill-based matching</div>
+            <div class="feature">✓ Academic eligibility</div>
+            <div class="feature">✓ Internship discovery</div>
+        </div>
+    </section>
+
+    <!-- Student Registration Section -->
+    <section class="register" id="register">
+        <h2>Student Registration</h2>
+
+        <p>
+            Enter your academic details to discover suitable internships.
+        </p>
+
+        <form id="studentForm">
+
+            <label>Full Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label>USN</label>
+            <input
+                type="text"
+                id="usn"
+                placeholder="Enter your USN"
+                required
+            >
+
+            <label>Branch</label>
+            <select id="branch" required>
+                <option value="">Select Branch</option>
+                <option value="CSE">CSE</option>
+                <option value="AIML">AIML</option>
+                <option value="ISE">ISE</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+            </select>
+
+            <label>Semester</label>
+            <input
+                type="number"
+                id="semester"
+                min="1"
+                max="8"
+                placeholder="Enter semester"
+                required
+            >
+
+            <label>CGPA</label>
+            <input
+                type="number"
+                id="cgpa"
+                min="0"
+                max="10"
+                step="0.01"
+                placeholder="Enter CGPA"
+                required
+            >
+
+            <label>Technical Skills</label>
+            <input
+                type="text"
+                id="skills"
+                placeholder="Example: Python, Java, HTML"
+                required
+            >
+
+            <button type="submit" class="main-btn">
+                Check Eligibility
+            </button>
+
+        </form>
+    </section>
+
+    <!-- Eligibility Results -->
+    <section class="results" id="results">
+        <h2>Eligibility Results</h2>
+
+        <div id="resultContent">
+            <p>
+                Register to view your internship eligibility results.
+            </p>
+        </div>
+    </section>
+
+    <!-- Internship Listings -->
+    <section class="internships" id="internships">
+
+        <h2>Explore Internships</h2>
+
+        <div class="search-controls">
+
+            <input
+                type="text"
+                id="searchJob"
+                placeholder="Search internship by name"
+            >
+
+            <button
+                type="button"
+                class="main-btn"
+                onclick="searchInternship()"
+            >
+                Search
+            </button>
+
+            <button
+                type="button"
+                class="main-btn"
+                onclick="sortInternships()"
+            >
+                Sort by CGPA
+            </button>
+
+        </div>
+
+        <div class="job-container" id="jobList"></div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About InternTrack</h2>
+
+        <p>
+            InternTrack is a student-focused internship eligibility
+            finder designed to simplify the process of identifying
+            suitable internship opportunities using academic
+            qualifications and technical skills.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 InternTrack | Internship Eligibility Finder</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
